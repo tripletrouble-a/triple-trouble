@@ -20,6 +20,12 @@ npm run dev
 
 Хөтөч дээр [http://localhost:3000](http://localhost:3000)-г нээнэ.
 
+## GitHub Pages
+
+`main` руу push хийхэд GitHub Actions статик хувилбарыг build хийгээд GitHub Pages-д байршуулна. Нийтэлсний дараа сайт дараах хаягт нээгдэнэ:
+
+https://tripletrouble-a.github.io/triple-trouble/
+
 ## Одоогийн frontend demo
 
 - Жишээ эрлүүд харах, нэр/дүүрэг/сэжүүрээр хайх, олдсон эсэхээр шүүх.
