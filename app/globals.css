@@ -5412,7 +5412,8 @@ main::before {
 
 .landing-hero {
   min-height: 640px;
-  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  width: min(1280px, calc(100% - 64px));
+  grid-template-columns: minmax(0, 0.76fr) minmax(0, 1.24fr);
   gap: clamp(35px, 6vw, 78px);
   padding-block: 74px 86px;
 }
@@ -5495,7 +5496,8 @@ main::before {
 }
 
 .landing-hero .hero-art {
-  min-height: 480px;
+  min-height: 0;
+  aspect-ratio: 1.58;
   overflow: hidden;
   isolation: isolate;
   border: 1px solid #1e6db8;
@@ -5945,6 +5947,7 @@ main::before {
 @media (max-width: 760px) {
   .landing-hero {
     min-height: auto;
+    width: min(100% - 40px, 620px);
     grid-template-columns: minmax(0, 1fr);
     gap: 43px;
     padding-block: 55px 69px;
@@ -5955,12 +5958,13 @@ main::before {
   }
 
   .landing-hero .hero-art {
-    min-height: 390px;
+    aspect-ratio: 1.5;
   }
 }
 
 @media (max-width: 520px) {
   .landing-hero {
+    width: calc(100% - 36px);
     grid-template-columns: minmax(0, 1fr);
     gap: 34px;
     padding-block: 40px 58px;
@@ -5972,7 +5976,7 @@ main::before {
   }
 
   .landing-hero .hero-art {
-    min-height: 285px;
+    aspect-ratio: 1.42;
     box-shadow:
       inset 0 0 0 4px #ffffff08,
       inset 0 0 0 5px #65d8ff45,
