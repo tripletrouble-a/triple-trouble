@@ -73,6 +73,9 @@ export default function Home() {
         <div className="hero-art" aria-label="Хотын нууц бэлгийн зураглал">
           <span className="mongol-knot-band hero-knot-top" aria-hidden="true" />
           <span className="mongol-knot-band hero-knot-bottom" aria-hidden="true" />
+          <span className="hero-scene-index" aria-hidden="true">UB · 01 / 40</span>
+          <span className="hero-scene-spark hero-scene-spark-one" aria-hidden="true">✳</span>
+          <span className="hero-scene-spark hero-scene-spark-two" aria-hidden="true">✦</span>
           <svg
             aria-hidden="true"
             className="ub-landmarks"
@@ -123,6 +126,10 @@ export default function Home() {
               <small>том инээмсэглэл</small>
             </span>
           </div>
+          <span className="hero-scene-chip" aria-hidden="true">
+            <i />
+            <span>ДАРААГИЙН ЭРЭЛ<br /><strong>ХОТЫН ТӨВД</strong></span>
+          </span>
           <span className="art-caption">ХОТООР ДҮҮРЭН БОЛОМЖ</span>
         </div>
       </section>
