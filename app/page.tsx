@@ -119,6 +119,14 @@ export default function Home() {
             <div className="gift-bow gift-bow-left" />
             <div className="gift-bow gift-bow-right" />
           </div>
+          <Link
+            className="hero-gandan-pin"
+            href="/hunts"
+            aria-label="Гандангийн үүдний эрлийг үзэх"
+          >
+            <span className="hero-gandan-pin-icon" aria-hidden="true">✦</span>
+            <span>ГАНДАН · ҮҮД</span>
+          </Link>
           <div className="art-tag">
             <span className="tag-sparkle">✳</span>
             <span>
